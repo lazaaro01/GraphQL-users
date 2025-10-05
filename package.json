@@ -1,23 +1,26 @@
 {
-  "name": "graphql-users",
+  "name": "graphql-users-frontend",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Frontend moderno para o sistema GraphQL Users",
+  "main": "index.html",
   "scripts": {
-    "test": ""
+    "start": "npx http-server -p 8000 -o",
+    "dev": "npx live-server --port=8000 --open=/index.html",
+    "build": "echo 'Frontend estático - não requer build'",
+    "serve": "python -m http.server 8000"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "dependencies": {
-    "@prisma/client": "^6.16.2",
-    "apollo-server": "^3.13.0",
-    "bcryptjs": "^3.0.2",
-    "graphql": "^16.11.0",
-    "jsonwebtoken": "^9.0.2"
-  },
+  "keywords": [
+    "graphql",
+    "frontend",
+    "bootstrap",
+    "javascript",
+    "users",
+    "authentication"
+  ],
+  "author": "Seu Nome",
+  "license": "MIT",
   "devDependencies": {
-    "prisma": "^6.16.2"
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
   }
 }
